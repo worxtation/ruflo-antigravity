@@ -1,0 +1,23 @@
+{
+  "swarms": {
+    "swarm-1774309108993-61cyak": {
+      "swarmId": "swarm-1774309108993-61cyak",
+      "topology": "hierarchical",
+      "maxAgents": 15,
+      "status": "running",
+      "agents": [],
+      "tasks": [],
+      "config": {
+        "topology": "hierarchical",
+        "maxAgents": 15,
+        "strategy": "specialized",
+        "communicationProtocol": "message-bus",
+        "autoScaling": true,
+        "consensusMechanism": "majority"
+      },
+      "createdAt": "2026-03-23T23:38:28.993Z",
+      "updatedAt": "2026-03-23T23:38:28.993Z"
+    }
+  },
+  "version": "3.0.0"
+}

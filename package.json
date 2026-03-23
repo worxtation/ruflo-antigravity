@@ -1,0 +1,14 @@
+{
+  "name": "ruflo-workspace",
+  "version": "1.0.0",
+  "description": "Independent Ruflo workspace",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ruflo": "^3.5.42"
+  }
+}

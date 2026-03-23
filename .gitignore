@@ -1,0 +1,6 @@
+node_modules/
+.env
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/
+.DS_Store
